@@ -1,0 +1,67 @@
+[
+  {
+    "account_id": "acc01",
+    "niche_keyword": "rak dapur minimalis",
+    "niche_keywords": [
+      "rak dapur minimalis",
+      "organizer dapur aesthetic",
+      "tempat bumbu dapur aesthetic"
+    ],
+    "geelark_env_id": "ENV_ID_PHONE_1",
+    "bio_link_slug": "acc01-home",
+    "tts_voice": "id-ID-GadisNeural",
+    "threads_topic": "Home & Kitchen"
+  },
+  {
+    "account_id": "acc02",
+    "niche_keyword": "lampu meja aesthetic",
+    "niche_keywords": [
+      "lampu meja aesthetic",
+      "lampu tidur minimalis",
+      "dekorasi kamar aesthetic"
+    ],
+    "geelark_env_id": "ENV_ID_PHONE_2",
+    "bio_link_slug": "acc02-home",
+    "tts_voice": "id-ID-GadisNeural",
+    "threads_topic": "Room Decor"
+  },
+  {
+    "account_id": "acc03",
+    "niche_keyword": "keyboard mechanical wireless",
+    "niche_keywords": [
+      "keyboard mechanical wireless",
+      "mouse wireless silent",
+      "deskmat minimalis"
+    ],
+    "geelark_env_id": "ENV_ID_PHONE_3",
+    "bio_link_slug": "acc03-tech",
+    "tts_voice": "id-ID-ArdiNeural",
+    "threads_topic": "Desk Setup"
+  },
+  {
+    "account_id": "acc04",
+    "niche_keyword": "holder hp mobil",
+    "niche_keywords": [
+      "holder hp mobil",
+      "charger mobil fast charging",
+      "vacuum cleaner mobil portable"
+    ],
+    "geelark_env_id": "ENV_ID_PHONE_4",
+    "bio_link_slug": "acc04-tech",
+    "tts_voice": "id-ID-ArdiNeural",
+    "threads_topic": "Car Gadgets"
+  },
+  {
+    "account_id": "acc05",
+    "niche_keyword": "tumbler stainless tahan dingin",
+    "niche_keywords": [
+      "tumbler stainless tahan dingin",
+      "botol minum aesthetic",
+      "kotak makan anti tumpah"
+    ],
+    "geelark_env_id": "ENV_ID_PHONE_5",
+    "bio_link_slug": "acc05-daily",
+    "tts_voice": "id-ID-GadisNeural",
+    "threads_topic": "Daily Essentials"
+  }
+]
